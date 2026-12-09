@@ -1,0 +1,5 @@
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/site";
+export default function sitemap(): MetadataRoute.Sitemap {
+  return ["", "/menu", "/brunch", "/location", "/about", "/faq", "/contact", "/track", "/delivery-and-refunds", "/privacy", "/terms"].map((p) => ({ url: `${SITE_URL}${p}`, changeFrequency: "weekly" as const }));
+}
